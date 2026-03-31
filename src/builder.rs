@@ -1,3 +1,5 @@
+#![cfg(feature = "alloc")]
+
 use crate::{FamBox, FamBoxOwned, FamHeader};
 use core::{
     marker::PhantomData,
